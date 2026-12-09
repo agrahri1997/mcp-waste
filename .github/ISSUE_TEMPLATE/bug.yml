@@ -1,0 +1,43 @@
+name: Bug report
+description: Something is wrong or misleading in a report
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you ran, what you expected, and what you got instead.
+      placeholder: |
+        Command: mcp-waste --config .mcp.json --sessions ~/logs
+        Expected: server "x" tools measured; usage joined
+        Actual: ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Tool version
+      description: Output of `mcp-waste --version`
+      placeholder: "mcp-waste 0.2.1"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS and Python version
+      placeholder: "Linux, Python 3.12"
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Report output
+      description: The text/JSON report with secrets removed. For config issues, include the server entry shape (redact values).
+  - type: checkboxes
+    id: read-only
+    attributes:
+      label: Reminder
+      options:
+        - label: This is not a security vulnerability report (those follow SECURITY.md, not public issues)
+          required: true

@@ -1,0 +1,24 @@
+name: Feature request
+description: A new format, finding, or output mode
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What decision would this help you make?
+      description: Features exist to produce evidence — describe the decision you can't make today.
+      placeholder: "I want to know X before I do Y with my config."
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What should it look like?
+      description: New flag, new finding, new format support, new output mode...
+    validations:
+      required: true
+  - type: textarea
+    id: data
+    attributes:
+      label: Example input (if a new format)
+      description: A redacted sample of the config or log lines to support.
